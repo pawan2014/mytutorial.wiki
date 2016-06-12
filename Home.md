@@ -47,3 +47,11 @@ There are different ways to configure the vlaues
 * SPRING_APPLICATION_JSON like $ SPRING_APPLICATION_JSON='{"foo":{"bar":"spam"}}'
 * Java System properties -Dspring.application.json='{"foo":"bar"}'
 * application.properties inside the jar file and then outside the jar
+* or at @Configuration level
+
+### Random values
+RandomValuePropertySource inject random values
+`my.secret=${random.value | int | long}
+my.number.less.than.ten=${random.int(10)}
+my.number.in.range=${random.int[1024,65536]}`
+
