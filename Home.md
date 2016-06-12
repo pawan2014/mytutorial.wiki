@@ -37,3 +37,13 @@ ou can configure global devtools settings by adding a file named `.spring-boot-d
 ## Unit Test
 It is often desirable to call setWebEnvironment(false) when using SpringApplication within a JUnit test.
 
+## External Configuration
+Property values can be injected directly into your beans using the @Value annotation.
+`@Value("${name}")
+ private String name;`
+
+There are different ways to configure the vlaues
+* Command line arguments 
+* SPRING_APPLICATION_JSON like $ SPRING_APPLICATION_JSON='{"foo":{"bar":"spam"}}'
+* Java System properties -Dspring.application.json='{"foo":"bar"}'
+* application.properties inside the jar file and then outside the jar
