@@ -73,8 +73,8 @@ my.servers[0]=dev.bar.com
 my.servers[1]=foo.bar.com
 
 add at class or method level @ConfigurationProperties(prefix="my") and add following
-`private List<String> servers = new ArrayList<String>();
-
+`
+    private List<String> servers = new ArrayList<String>();
     public List<String> getServers() {
         return this.**servers**;
     }
