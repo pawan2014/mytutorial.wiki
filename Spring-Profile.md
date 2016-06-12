@@ -7,3 +7,6 @@ public class ProductionConfiguration {`
 Use property *spring.profiles.active* to specify which profile is active. you can specify this in the application profile or on command line like 
 `--spring.profiles.active=dev,hsqldb`
 `spring.profiles.active=dev,hsqldb`
+
+
+> `spring.profiles.include` : profile-specific properties that add to the active profiles rather than replace them
