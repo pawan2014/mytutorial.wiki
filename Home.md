@@ -17,3 +17,6 @@ you can always exclude by defining `@EnableAutoConfiguration(exclude={DataSource
 
 ## Running application in debug mode
 `java -Xdebug -Xrunjdwp:server=y,transport=dt_socket,address=8000,suspend=n -jar target/myproject-0.0.1-SNAPSHOT.jar`
+
+When running application with gradle the you can also export the variables that can be consumed by running code
+export JAVA_OPTS=-Xmx1024m -XX:MaxPermSize=128M -Djava.security.egd=file:/dev/./urandom
