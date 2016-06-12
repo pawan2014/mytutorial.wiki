@@ -20,3 +20,7 @@ you can always exclude by defining `@EnableAutoConfiguration(exclude={DataSource
 
 When running application with gradle the you can also export the variables that can be consumed by running code
 export JAVA_OPTS=-Xmx1024m -XX:MaxPermSize=128M -Djava.security.egd=file:/dev/./urandom
+
+Cache options are usually configured by settings in your application.properties file. For example, Thymeleaf offers the spring.thymeleaf.cache property.
+
+Applications that use spring-boot-devtools will automatically restart whenever files on the classpath change
