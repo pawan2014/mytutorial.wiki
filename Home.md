@@ -16,4 +16,4 @@ you can always exclude by defining `@EnableAutoConfiguration(exclude={DataSource
 `@ComponentScan` is used to scan the packages. `@Autowired` is the constructor approach to inject objects. if application class is at root the there is no need to add property to @componentscan. 
 
 ## Running application in debug mode
-java -Xdebug -Xrunjdwp:server=y,transport=dt_socket,address=8000,suspend=n -jar target/myproject-0.0.1-SNAPSHOT.jar
+`java -Xdebug -Xrunjdwp:server=y,transport=dt_socket,address=8000,suspend=n -jar target/myproject-0.0.1-SNAPSHOT.jar`
