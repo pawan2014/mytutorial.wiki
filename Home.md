@@ -55,3 +55,11 @@ RandomValuePropertySource inject random values
 my.number.less.than.ten=${random.int(10)}    
 my.number.in.range=${random.int[1024,65536]}  `
 
+### application.properties
+properties from the file are added to the *Environment*. Will load files from 
+* /config
+* /
+* classpath root
+
+SPRING_CONFIG_NAME is same as spring.config.name in case of environment variables. Profile-specific properties can also be defined using the naming convention `application-{profile}.properties`. Profile-specific files always overriding the non-specific ones irrespective of whether the profile-specific files are inside or outside your packaged jar. 
+Environment has default Profile.  if no profiles are explicitly activated then properties from `application-default.properties` are loaded
