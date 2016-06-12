@@ -14,3 +14,9 @@ logging.level.org.springframework.web=DEBUG
 for any custom logging framework, the file can be added to configure the logging framework. for e.g. logback-spring.xml. this file can be placed in the root of the classpath, or in a location specified by the Spring Environment property logging.config.
 
 
+##Logback extensions
+<springProfile> tag allows you to optionally include or exclude sections of configuration based on the active Spring profiles
+    `<springProfile name="dev, staging">
+    <!-- configuration to be enabled when the "dev" or "staging" profiles are active -->
+</springProfile>
+    `
