@@ -33,3 +33,7 @@ ou can configure global devtools settings by adding a file named `.spring-boot-d
 
 ##Application events and listeners
 > Need to understand more
+
+## Unit Test
+It is often desirable to call setWebEnvironment(false) when using SpringApplication within a JUnit test.
+
