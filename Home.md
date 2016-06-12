@@ -65,5 +65,5 @@ SPRING_CONFIG_NAME is same as spring.config.name in case of environment variable
 Environment has default Profile.  if no profiles are explicitly activated then properties from `application-default.properties` are loaded
 
 *Placeholders* in properties : 
-`app.name=MyApp  
-app.description=${app.name} is a Spring Boot application`
+    `app.name=MyApp  
+    app.description=${app.name} is a Spring Boot application`
