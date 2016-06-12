@@ -27,3 +27,6 @@ Applications that use spring-boot-devtools will automatically restart whenever f
 **Disabling restart** you can disable it using the spring.devtools.restart.enabled property. If you need to completely disable restart support `System.setProperty("spring.devtools.restart.enabled", "false");`
 
 Using a **trigger** file : `spring.devtools.restart.trigger-file` which is a special file that must be modified when you want to actually trigger a restart check
+
+## Global Setting
+ou can configure global devtools settings by adding a file named `.spring-boot-devtools.properties` to your $HOME folder. Any properties added to this file will apply to all Spring Boot applications on your machine that use devtools.
