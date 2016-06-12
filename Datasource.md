@@ -18,11 +18,10 @@ spring.datasource.jndi-name=java:jboss/datasources/customers
 ## JDBC Template
 JdbcTemplate and NamedParameterJdbcTemplate classes are auto-configured and you can @Autowire  
  
-`   
+  
     private final JdbcTemplate jdbcTemplate;
 
     @Autowired
     public MyBean(JdbcTemplate jdbcTemplate) {
         this.jdbcTemplate = jdbcTemplate;
     }
-`
