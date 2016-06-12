@@ -13,9 +13,3 @@ Use property *spring.profiles.active* to specify which profile is active. you ca
 
 :-1:  TODO: find out more on this
 
-
-<springProfile> tag allows you to optionally include or exclude sections of configuration based on the active Spring profiles
-    `<springProfile name="dev, staging">
-    <!-- configuration to be enabled when the "dev" or "staging" profiles are active -->
-</springProfile>
-    `
