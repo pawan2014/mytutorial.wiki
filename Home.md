@@ -50,7 +50,7 @@ There are different ways to configure the vlaues
 * or at @Configuration level
 
 ### Random values
-RandomValuePropertySource inject random values
+RandomValuePropertySource inject random values  
 `my.secret=${random.value | int | long}  
 my.number.less.than.ten=${random.int(10)}  
 my.number.in.range=${random.int[1024,65536]}  `
