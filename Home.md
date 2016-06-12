@@ -30,3 +30,6 @@ Using a **trigger** file : `spring.devtools.restart.trigger-file` which is a spe
 
 ## Global Setting
 ou can configure global devtools settings by adding a file named `.spring-boot-devtools.properties` to your $HOME folder. Any properties added to this file will apply to all Spring Boot applications on your machine that use devtools.
+
+##Application events and listeners
+> Need to understand more
