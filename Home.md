@@ -64,6 +64,18 @@ properties from the file are added to the *Environment*. Will load files from
 SPRING_CONFIG_NAME is same as spring.config.name in case of environment variables. Profile-specific properties can also be defined using the naming convention `application-{profile}.properties`. Profile-specific files always overriding the non-specific ones irrespective of whether the profile-specific files are inside or outside your packaged jar. 
 Environment has default Profile.  if no profiles are explicitly activated then properties from `application-default.properties` are loaded
 
-*Placeholders* in properties : 
+**Placeholders** in properties : 
     `app.name=MyApp  
     app.description=${app.name} is a Spring Boot application`
+
+**Accessing list properties**
+my.servers[0]=dev.bar.com
+my.servers[1]=foo.bar.com
+
+add at class or method level @ConfigurationProperties(prefix="my") and add following
+`private List<String> servers = new ArrayList<String>();
+
+    public List<String> getServers() {
+        return this.**servers**;
+    }
+`
