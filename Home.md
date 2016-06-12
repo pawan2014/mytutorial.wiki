@@ -23,7 +23,7 @@ export JAVA_OPTS=-Xmx1024m -XX:MaxPermSize=128M -Djava.security.egd=file:/dev/./
 
 Cache options are usually configured by settings in your application.properties file. For example, Thymeleaf offers the spring.thymeleaf.cache property.
 
-Applications that use spring-boot-devtools will automatically restart whenever files on the classpath change
-Disabling **restart** you can disable it using the spring.devtools.restart.enabled property. If you need to completely disable restart support `System.setProperty("spring.devtools.restart.enabled", "false");`
+Applications that use spring-boot-devtools will automatically restart whenever files on the classpath change.
+**Disabling restart** you can disable it using the spring.devtools.restart.enabled property. If you need to completely disable restart support `System.setProperty("spring.devtools.restart.enabled", "false");`
 
 Using a **trigger** file : `spring.devtools.restart.trigger-file` which is a special file that must be modified when you want to actually trigger a restart check
